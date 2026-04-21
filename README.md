@@ -140,7 +140,7 @@ The dashboard provides a **clear and interactive business view** of customer beh
 
 ## 📸 Dashboard Preview
 
-![Dashboard](images/dashboard_preview.png)
+![Dashboard](https://github.com/HamzyinTech/Customer-Churn-RFM-Analysis/blob/main/Customer%20Churn%20Analyticcs/Image/Customer_Churn%20Analytics_Dash.png)
 
 ---
 
